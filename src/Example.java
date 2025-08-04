@@ -4,5 +4,6 @@ public class Example {
         System.out.println("Hello, World!");
         System.out.println("This is a simple Java program.");
         System.out.println("Let's learn Git together!");
+        Add.add(10,20);
     }
 }
